@@ -17,6 +17,6 @@ This GitHub profile serves as a repository for independent projects, technical e
 ---
 
 ### Elsewhere
-- Website: [https://tivon.io](https://tivon.io)
-- LinkedIn: [https://www.linkedin.com/in/tivonjohnson/](https://www.linkedin.com/in/tivonjohnson/)
-- Medium: [https://medium.com/@tivon.io](https://medium.com/@tivon.io)
+- [Website](https://tivon.io)
+- [LinkedIn](https://www.linkedin.com/in/tivonjohnson/)
+- [Medium](https://medium.com/@tivon.io)
