@@ -1,12 +1,18 @@
 ## Tivon Johnson
 
-**Applied analytics and data science for business decisions**
+**Data Science, Data Engineering, and Applied Analytics**
 
-I'm a data analyst with a background in finance and accounting. I use SQL, Python, and Power BI to analyze data, build analytical solutions, and help answer business questions.
+I am a data scientist with a background in finance, accounting, and market research. My interests span data science, data engineering, statistical analysis, and the application of analytical methods to real-world problems.
 
-Over the course of my career, I've worked with financial, operational, customer, and market data across business analysis, business intelligence, and market research. The repositories below showcase complete analytics projects that apply SQL, Python, and data science techniques to real business problems.
+This GitHub profile serves as a repository for independent projects, technical experiments, and reusable analytical resources. My work emphasizes methodological transparency, reproducibility, and practical application.
 
-Each repository includes documentation that explains the business question, methodology, analysis, and key findings.
+### Areas of Interest
+
+- Data science and applied research
+- Data engineering and distributed computing
+- Python, SQL, PySpark, and Databricks
+- Mathematics, statistics, and machine learning
+- Analytical workflows and AI-assisted development
 
 ---
 
